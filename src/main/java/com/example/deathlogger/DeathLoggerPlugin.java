@@ -5,12 +5,6 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.entity.PlayerDeathEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
-/**
- * Plugin: DeathLogger
- * Purpose: Logs player death events to console for later processing.
- * Notes: Built for Paper 1.21.x (Java 21).
- */
-
 public final class DeathLoggerPlugin extends JavaPlugin implements Listener {
     @Override
     public void onEnable() {

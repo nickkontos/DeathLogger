@@ -1,27 +1,15 @@
 # DeathLogger
 
-Logs player death events to the server log in a structured format so other tooling can consume it later.
+Writes player deaths to the server log for the stats tools
+Each line includes the player name, UUID, world, cause and vanilla death message
 
-## What it does
-- Listens to `PlayerDeathEvent`.
-- Writes a single log line with player name, UUID, world, damage cause, and the vanilla death message.
+Build with Java 21 or later and Maven:
 
-## Log format
-Example:
-```
-[PLAN-DEATH] player=Steve uuid=... world=world cause=ENTITY_ATTACK msg="Steve was slain by Zombie"
+```sh
+mvn package
 ```
 
-## Config
-None.
+Copy `target/DeathLogger.jar` into `plugins/`
+There are no commands or config files
 
-## Commands
-None.
-
-## Build
-- Java 21 (class file version 65)
-- Paper 1.21.x
-
-## Related
-- Plan (Player Analytics): https://www.spigotmc.org/resources/plan-player-analytics.32536/
-- StatsSync: https://github.com/nickkontos/StatsSync
+The log prefix is `[PLAN-DEATH]`
